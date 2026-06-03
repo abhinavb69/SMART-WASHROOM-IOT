@@ -1,4 +1,4 @@
-Smart Washroom Monitoring System using ESP32
+Smart public toilet  Monitoring System using ESP32
 
 ## Overview
 
